@@ -36,4 +36,6 @@ npm run build
 
 ## Deployment
 
-Pushes to `main` are built and deployed to GitHub Pages by the workflow in `.github/workflows/deploy-pages.yml`. The Vite build uses relative asset paths so the site works from the `/trytofocus/` project URL.
+In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions** once. This prevents the legacy branch publisher from serving the unbuilt Vite source.
+
+After that, pushes to `main` are built and deployed by the workflow in `.github/workflows/deploy-pages.yml`. The Vite build uses relative asset paths so the site works from the `/trytofocus/` project URL.
