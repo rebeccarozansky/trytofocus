@@ -1,0 +1,16 @@
+{
+  "name": "trytofocus",
+  "version": "0.0.0",
+  "description": "A tactile manual-focus exercise inspired by a 35 mm film camera.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "images:update": "node scripts/generate-wikimedia-catalog.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.1.1"
+  }
+}
