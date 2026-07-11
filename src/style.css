@@ -299,7 +299,6 @@ a {
 .viewfinder {
   --focus-blur: 8px;
   --image-scale: 1.05;
-  --split-shift: 0px;
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
@@ -443,26 +442,6 @@ a {
   left: -7px;
   width: calc(100% + 14px);
   height: 1px;
-}
-
-.prism-line {
-  position: absolute;
-  z-index: 2;
-  left: 17%;
-  width: 66%;
-  height: 1px;
-  background: rgba(238, 235, 220, 0.86);
-  transition: transform 50ms linear;
-}
-
-.prism-line-top {
-  top: calc(50% - 2px);
-  transform: translateX(var(--split-shift));
-}
-
-.prism-line-bottom {
-  top: calc(50% + 2px);
-  transform: translateX(calc(var(--split-shift) * -1));
 }
 
 .focus-dot {

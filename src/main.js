@@ -125,10 +125,7 @@ document.querySelector('#app').innerHTML = `
                   <span class="frame-corner top-right"></span>
                   <span class="frame-corner bottom-left"></span>
                   <span class="frame-corner bottom-right"></span>
-                  <span class="focus-prism">
-                    <i class="prism-line prism-line-top"></i>
-                    <i class="prism-line prism-line-bottom"></i>
-                  </span>
+                  <span class="focus-prism"></span>
                   <span class="focus-dot"></span>
                 </div>
 
@@ -341,11 +338,9 @@ const setFocus = (value, announce = false, dismissHint = true) => {
   const difference = focusValue - target
   const distance = Math.abs(difference)
   const blur = distance < 0.8 ? 0 : Math.min(12.5, distance * 0.225)
-  const split = Math.max(-9, Math.min(9, difference * 0.18))
 
   elements.viewfinder.style.setProperty('--focus-blur', `${blur.toFixed(2)}px`)
   elements.viewfinder.style.setProperty('--image-scale', (1.025 + blur * 0.0035).toFixed(3))
-  elements.viewfinder.style.setProperty('--split-shift', `${split.toFixed(2)}px`)
   elements.focusRail.style.setProperty('--focus-position', `${100 - focusValue}%`)
   elements.focusRail.setAttribute('aria-valuenow', String(focusValue))
   elements.focusRail.setAttribute(
