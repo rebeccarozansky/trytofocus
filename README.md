@@ -33,14 +33,3 @@ Create a production build with:
 ```sh
 npm run build
 ```
-
-## Image sources
-
-- “Kabukichō after dark” — Basile Morin, CC BY-SA 4.0
-- “Valley of the Ten Peaks” — Gorgo, public domain
-- “Common kingfisher” — Frank-2.0, CC0
-- “Tokyo International Forum” — Basile Morin, CC BY-SA 4.0
-- “Red fox in winter” — ClaudiaTen, CC BY-SA 4.0
-- “Dōtonbori at night” — Martin Falbisoner, CC BY-SA 4.0
-
-Each in-app credit links to the corresponding Wikimedia Commons file page and full license details.
