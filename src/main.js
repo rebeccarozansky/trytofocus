@@ -69,7 +69,7 @@ const fallbackFrames = [
   },
 ]
 
-const CATALOG_URL = '/data/wikimedia-images.json'
+const CATALOG_URL = `${import.meta.env.BASE_URL}data/wikimedia-images.json`
 const ROLL_SIZE = 6
 const LAST_ROLL_KEY = 'try-to-focus:last-roll'
 

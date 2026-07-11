@@ -33,3 +33,7 @@ Create a production build with:
 ```sh
 npm run build
 ```
+
+## Deployment
+
+Pushes to `main` are built and deployed to GitHub Pages by the workflow in `.github/workflows/deploy-pages.yml`. The Vite build uses relative asset paths so the site works from the `/trytofocus/` project URL.
